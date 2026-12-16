@@ -1,0 +1,63 @@
+{
+    "status": "success",
+    "updated_at": 1797435858,
+    "playlists": [],
+    "manual_channels": [],
+    "category_order": [
+        "beIN SPORT",
+        "beIN ENT",
+        "TOD",
+        "SSC Group",
+        "STARZ PLAY",
+        "OSN Group",
+        "MBC Group"
+    ],
+    "excluded_categories": [],
+    "categories_meta": [],
+    "category_logos": {
+        "beIN SPORT": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/BeIN_Sports_logo.svg/320px-BeIN_Sports_logo.svg.png",
+        "beIN ENT": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/BeIN_Sports_logo.svg/320px-BeIN_Sports_logo.svg.png",
+        "TOD": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/TOD_Logo.svg/320px-TOD_Logo.svg.png",
+        "SSC Group": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/SSC_Channel_Logo.png/320px-SSC_Channel_Logo.png",
+        "STARZ PLAY": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Starzplay_Logo.png/320px-Starzplay_Logo.png",
+        "OSN Group": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/OSN_logo.svg/320px-OSN_logo.svg.png",
+        "MBC Group": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/MBC_Group_logo.svg/320px-MBC_Group_logo.svg.png"
+    },
+    "sections_visibility": {
+        "live_general": true,
+        "live_albasha": true,
+        "live_fallaka": true,
+        "live_foul": true,
+        "live_vip": true,
+        "live_aya": true,
+        "live_bab": true,
+        "live_rizen": true,
+        "live_majed": true,
+        "live_elahmad": true,
+        "live_os": true,
+        "cinema": true,
+        "matches": true,
+        "match_stats": true
+    },
+    "site_domains": {
+        "koratv": "https://koratv.vip/",
+        "mycima": "https://mycima.locker/",
+        "tvsiir": "https://tvsiir.co/",
+        "yallanbadir": "https://www.yalla-nbadir.live/"
+    },
+    "rizen_api_url": "",
+    "majed_site_url": "https://majed-koora.live/",
+    "app_notice": {
+        "active": false,
+        "title": "",
+        "message": "",
+        "badge": "تنبيه"
+    },
+    "app_update": {
+        "version_code": 3,
+        "version_name": "1.2",
+        "download_url": "",
+        "notes": "",
+        "force": false
+    }
+}
